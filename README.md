@@ -8,8 +8,8 @@
 <hr>
 <br>
 <p align='center'>
-<img src="https://komarev.com/ghpvc/?username=vimukthisarathchandra">&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://img.shields.io/github/followers/vimukthisarathchandra?style=social">&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://komarev.com/ghpvc/?username=vimukthi-s">&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://img.shields.io/github/followers/vimukthi-s?style=social">&nbsp;&nbsp;&nbsp;&nbsp;
 </p>
 <br>
 
@@ -55,7 +55,7 @@
 ### ⚙️ &nbsp;GitHub Analytics
 
 <p align="center">
-<a href="https://github.com/VimukthiSarathchandra">
+<a href="https://github.com/vimukthi-s">
   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=VimukthiSarathchandra&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=VimukthiSarathchandra&layout=compact&langs_count=8&theme=algolia"/>
 </a>
